@@ -1,0 +1,6 @@
+com\landsoft\prueba\model\EmpleadoDTO.class
+com\landsoft\prueba\CloudApplication.class
+com\landsoft\prueba\service\EmpleadoService.class
+com\landsoft\prueba\controller\EmpleadoController.class
+com\landsoft\prueba\gcp\BigQueryConfig.class
+com\landsoft\prueba\repository\EmpleadoRepository.class

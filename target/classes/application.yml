@@ -1,0 +1,8 @@
+
+server:
+  # cloud run define el puerto en la variable de entorno PORT si PORT no existe o en local se usa 8080 por defecto
+  port: ${PORT:8080}
+
+spring:
+  application:
+    name: cascaron-cloud-bigquery
